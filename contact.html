@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saranya | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="outer-frame">
+    <div class="wrapper">
+
+      <!-- Header -->
+      <header>
+        <div class="logo">
+          <a href="index.html">
+            Bevara <span>Sai Saranya</span>
+          </a>
+        </div>
+
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <section class="section">
+
+          <h1 class="section-title">Contact Me</h1>
+
+          <p style="text-align: center; margin-bottom: 16px;">
+            Feel free to reach out for internships, collaborations, or any opportunities.
+          </p>
+
+          <!-- Contact Form -->
+          <form id="contact-form" action="https://formspree.io/f/xvzwvbkj" method="POST">
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 10px;">
+              Send Message
+            </button>
+
+          </form>
+
+          <!-- Success Message -->
+          <p id="success-msg" style="margin-top: 12px; color: green;"></p>
+
+          <!-- Direct Contact -->
+          <p style="margin-top: 20px;">
+            Or contact me directly:<br>
+            Email:
+            <a href="mailto:saranyabevara812@gmail.com">
+              saranyabevara812@gmail.com
+            </a><br>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/bevara-sai-saranya-867109349"
+               target="_blank">
+              View my LinkedIn
+            </a>
+          </p>
+
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer>
+        © 2026 Bevara Sai Saranya. All rights reserved.
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Success Message Script -->
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function () {
+      document.getElementById("success-msg").innerText =
+        "Thank you! Your message has been sent successfully.";
+    });
+  </script>
+
+</body>
+</html>

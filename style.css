@@ -1,0 +1,285 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* Page background: pure white everywhere */
+body {
+  background-color: #ffffff; /* white full page */
+}
+
+/* OUTER black border on all page edges */
+.outer-frame {
+  min-height: 100vh;              /* full height */
+  border: 8px solid #000000;      /* thick black border on edges */
+  padding: 10px;                  /* small gap between black and lavender */
+}
+
+/* INNER thick lavender border inside black border */
+.wrapper {
+  min-height: calc(100vh - 36px); /* adjust for borders + padding */
+  background-color: #ffffff;      /* white where text is */
+  border: 14px solid #b39ddb;     /* thick lavender border just inside black */
+  padding: 20px;
+  color: #000000;
+}
+
+/* Header / navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #cccccc;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #7e57c2;
+}
+
+.logo a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333333;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+  background: #b39ddb;
+  color: #000000;
+}
+
+/* Main content general styles */
+main {
+  margin-top: 10px;
+}
+
+/* Home page layout */
+.main-content {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.8fr);
+  gap: 24px;
+  align-items: center;
+}
+
+/* Left side (text) */
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+  color: #7e57c2;
+}
+
+.hero-text h2,
+.hero-role {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.hero-text p,
+.hero-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333333;
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #7e57c2;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #7e57c2;
+  border: 1px solid #7e57c2;
+}
+
+/* Right side card */
+.hero-card {
+  background: #f3e5f5;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #d1c4e9;
+}
+
+.hero-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.hero-card p {
+  font-size: 13px;
+  color: #333333;
+  line-height: 1.5;
+}
+
+/* Section titles (About, Projects, etc.) */
+.section-title {
+  font-size: 24px;
+  margin-bottom: 16px;
+  color: #7e57c2;
+  text-align: center;
+}
+
+/* Generic section container */
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Cards (Projects, Contact cards if any) */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 14px;
+  border: 1px solid #e0e0e0;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #555555;
+}
+
+/* Resume items */
+.item {
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+.item-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.item-subtitle {
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 4px;
+}
+
+.item-description {
+  font-size: 13px;
+  color: #333333;
+}
+
+/* Contact form */
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #bdbdbd;
+  background: #ffffff;
+  color: #333333;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* Footer */
+footer {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 12px;
+  color: #777777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .outer-frame {
+    border-width: 6px;
+    padding: 8px;
+  }
+
+  .wrapper {
+    border-width: 10px;
+    padding: 14px;
+    min-height: auto;
+  }
+
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
